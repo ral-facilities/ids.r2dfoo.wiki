@@ -1,6 +1,6 @@
 # Introduction
 
-ids.r2dfoo is a forked version of the main IcatProject IDS.
+ids.r2dfoo is a forked version of the main IcatProject IDS component (ids.server).
 
 The name comes from the fact that it is designed to work with Read Only, 2 Level (archive/tape and main/disk storage), and Datafile oriented systems (rather than Dataset where all files in a dataset are stored together in a zip).
 
