@@ -47,7 +47,7 @@ If you didn't follow the ICAT server instructions, create `~/.m2/settings.xml` a
          <properties>
              <serverUrl>https://localhost.localdomain:8181</serverUrl>
              <luceneUrl>https://localhost.localdomain:8181</luceneUrl>
-             <javax.net.ssl.trustStore>/home/glassfish/payara41/glassfish/domains/domain1/config/cacerts.jks</javax.net.ssl.trustStore>
+             <javax.net.ssl.trustStore>/home/glassfish/payara5/glassfish/domains/domain1/config/cacerts.jks</javax.net.ssl.trustStore>
              <containerHome>/home/glassfish/payara41</containerHome>
              <testHome>/home/glassfish/test</testHome>
          </properties>
